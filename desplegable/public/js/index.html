@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SGC ISO 9001 - Ejemplo Proyecto</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <!-- Login Modal -->
+  <div id="login-modal">
+    <form id="login-form">
+      <h2>Iniciar sesión</h2>
+      <div>
+        <label>Usuario:<br>
+          <input type="text" id="login-usuario" required autocomplete="username">
+        </label>
+      </div>
+      <div>
+        <label>Contraseña:<br>
+          <input type="password" id="login-password" required autocomplete="current-password">
+        </label>
+      </div>
+      <div id="login-error"></div>
+      <button type="submit">Entrar</button>
+    </form>
+  </div>
+  <div id="main-content-blur">  
+    <!-- Botones ISO -->
+    <div class="iso-btns" id="iso-btns">
+      <button id="btn-iso9001">ISO 9001</button>
+      <button id="btn-iso27001">ISO 27001</button>
+    </div>
+    <!-- Botones secundarios para ISO 9001 -->
+    <div class="iso9001-options" id="iso9001-options">
+      <button> <a href="C:\Users\Laura Lopez\3D Objects\implementacion.zip">implementacion</a></button>
+      <button> <a href="C:\Users\Laura Lopez\3D Objects\Capacitacion.zip">Capacitacion</a></button>
+      <button> <a href="https://drive.google.com/drive/folders/1oZ4-NeVQSxsYVd3Mko-0r9OOE2Yip1vL?usp=sharing">Auditoria</a> </button>
+    </div>
+  </div>
+  <script src="../js/main.js"></script>
+</body>
+</html>
